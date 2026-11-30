@@ -15,6 +15,34 @@ Plug a phone or a PC into the USB-C port: the board shows up as a standard USB s
   <img width="500" alt="Bottom view" src="Images/3D_bottom.png" />
 </p>
 
+## 🤝 Sponsored by PCBWay
+
+<p align="center">
+  <img src="Images/front2.jpg" width="48%">
+  <img src="Images/detail.jpg" width="48%">
+  <img src="Images/back.jpg" width="60%">
+</p>
+
+The v1.0 boards of this project were kindly sponsored by **[PCBWay](https://www.pcbway.com)**.
+Thanks for supporting open-source hardware!
+
+**Service & support:** ordering was simple and intuitive. I uploaded the KiCad Gerbers, the engineering
+review was quick and thorough, and support answered my questions within a few hours, always
+clear and professional. I could follow every production step in real time from my account.
+Production and shipping took only 15 days, and the boards arrived in Italy carefully packed
+and vacuum-sealed.
+
+**Quality:** honestly better than I expected. The matte black solder mask is uniform and flawless,
+and the white silkscreen is very sharp: even the fine-line fox artwork on the back is reproduced
+in full detail, down to the thinnest lines. Pads are clean and well aligned, the edges are smooth,
+the plated holes are precise, and every connector and potentiometer fit on the first try.
+It feels like a professional, production-grade board.
+
+**Result:** the board worked on first power-up, with no rework needed.
+If you are looking for a reliable PCB manufacturer for your next project, I highly recommend
+**[PCBWay](https://www.pcbway.com)**!
+
+---
 
 ---
 
